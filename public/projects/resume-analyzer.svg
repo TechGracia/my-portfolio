@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090A0C"/>
+      <stop offset="100%" stop-color="#191516"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 250) scale(340 230)">
+      <stop offset="0%" stop-color="#FF705E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FF705E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD0C9"/>
+      <stop offset="100%" stop-color="#E65F50"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="rgba(255,255,255,0.032)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+
+  <!-- Back layered sheet behind resume -->
+  <rect x="66" y="92" width="236" height="340" rx="18" fill="rgba(16,16,26,0.5)" stroke="rgba(255,255,255,0.06)"/>
+
+  <!-- Left Document Card (Resume) -->
+  <rect x="88" y="70" width="244" height="354" rx="18" fill="rgba(16,16,26,0.9)" stroke="rgba(255,255,255,0.12)"/>
+  <line x1="116" y1="70.5" x2="236" y2="70.5" stroke="url(#accent)" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <rect x="116" y="102" width="52" height="52" rx="12" fill="rgba(255,112,94,0.16)" stroke="rgba(255,137,121,0.38)"/>
+  <circle cx="142" cy="122" r="8.5" fill="#FFD0C9"/>
+  <path d="M127 143C127 136 133.5 131.5 142 131.5C150.5 131.5 157 136 157 143" stroke="#FFD0C9" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="184" y="110" width="118" height="12" rx="6" fill="rgba(255,255,255,0.74)"/>
+  <rect x="184" y="132" width="84" height="8" rx="4" fill="rgba(255,176,165,0.48)"/>
+
+  <line x1="116" y1="178" x2="304" y2="178" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="116" y="198" width="174" height="8" rx="4" fill="rgba(255,255,255,0.24)"/>
+  <rect x="116" y="218" width="146" height="8" rx="4" fill="rgba(255,255,255,0.16)"/>
+  <rect x="116" y="238" width="184" height="8" rx="4" fill="rgba(255,255,255,0.16)"/>
+
+  <!-- Scan Beam Line -->
+  <line x1="100" y1="264" x2="320" y2="264" stroke="url(#accent)" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <!-- Extracted Skill Chips -->
+  <rect x="116" y="284" width="78" height="26" rx="13" fill="rgba(255,112,94,0.22)" stroke="rgba(255,137,121,0.45)"/>
+  <rect x="202" y="284" width="94" height="26" rx="13" fill="rgba(230,95,80,0.2)" stroke="rgba(240,120,104,0.4)"/>
+  <rect x="116" y="320" width="104" height="26" rx="13" fill="rgba(255,112,94,0.16)" stroke="rgba(255,137,121,0.35)"/>
+  <rect x="228" y="320" width="66" height="26" rx="13" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+
+  <rect x="116" y="370" width="188" height="10" rx="5" fill="rgba(255,255,255,0.08)"/>
+  <rect x="116" y="370" width="142" height="10" rx="5" fill="url(#accent)"/>
+
+  <!-- Center Vector Similarity Bridge -->
+  <path d="M332 194 C384 194, 416 170, 468 170" stroke="url(#accent)" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M332 296 C388 296, 412 246, 468 246" stroke="url(#accent)" stroke-width="2.5"/>
+  <path d="M332 333 C388 333, 412 346, 468 346" stroke="rgba(255,137,121,0.5)" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <circle cx="400" cy="250" r="32" stroke="rgba(255,137,121,0.2)" stroke-dasharray="3 4"/>
+  <circle cx="400" cy="250" r="22" fill="#201817" stroke="rgba(255,176,165,0.6)" stroke-width="1.5"/>
+  <circle cx="400" cy="250" r="7" fill="#FFB0A5"/>
+
+  <!-- Right Analysis Panel (Similarity & Skill Match) -->
+  <rect x="468" y="70" width="246" height="354" rx="18" fill="rgba(16,16,26,0.9)" stroke="rgba(255,255,255,0.12)"/>
+
+  <!-- Match Gauge -->
+  <circle cx="591" cy="172" r="68" stroke="rgba(255,137,121,0.12)" stroke-dasharray="3 6"/>
+  <circle cx="591" cy="172" r="54" stroke="rgba(255,255,255,0.07)" stroke-width="11"/>
+  <circle cx="591" cy="172" r="54" stroke="url(#accent)" stroke-width="11" stroke-linecap="round" stroke-dasharray="282 340" transform="rotate(-90 591 172)"/>
+  <circle cx="591" cy="172" r="35" fill="rgba(255,112,94,0.12)"/>
+  <rect x="569" y="166" width="44" height="12" rx="6" fill="#FFE2DC"/>
+
+  <!-- Feature Match Rows -->
+  <rect x="498" y="264" width="186" height="36" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="518" cy="282" r="5" fill="#FFB0A5"/>
+  <rect x="534" y="278" width="128" height="8" rx="4" fill="rgba(255,255,255,0.48)"/>
+
+  <rect x="498" y="312" width="186" height="36" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="518" cy="330" r="5" fill="#F07868"/>
+  <rect x="534" y="326" width="108" height="8" rx="4" fill="rgba(255,255,255,0.36)"/>
+
+  <rect x="498" y="360" width="186" height="36" rx="10" fill="rgba(255,112,94,0.13)" stroke="rgba(255,137,121,0.34)"/>
+  <circle cx="518" cy="378" r="5" fill="#FFD0C9"/>
+  <rect x="534" y="374" width="120" height="8" rx="4" fill="#FFE2DC"/>
+</svg>
